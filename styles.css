@@ -1,0 +1,85 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Montserrat, 'Roboto Condensed';
+    text-align: center;
+    background-color:rgba(172, 241, 144, 0.466);
+    margin: 0px;
+    padding: 50px 60px;
+}
+
+
+h1{
+    color:aliceblue;
+    font-size: 100px;
+    background-color:rgba(132, 234, 92, 0.466)
+
+}
+
+h2{
+    text-transform:uppercase;
+    color:rgba(228, 182, 121, 0.722);
+
+}
+
+.title h2{
+    text-transform: lowercase;
+}
+
+.title p{
+    border: solid 2px burlywood;
+    width: 1800px;
+    height:300px;
+    text-align: left;
+    background-image: url();
+
+}
+.table{
+    position:relative;
+    display: inline-block;
+    width: 500px;
+    height: auto;
+    text-align: center;
+    top: 15px;
+}
+
+th{
+    border: solid 2px burlywood;
+}
+
+td{
+    border: solid 2px burlywood;
+    text-align:center;
+    padding: 10px 15px;
+    width: 200px;
+    background-color: rgba(132, 234, 92, 0.466);
+}
+
+.discover a{
+    background-color: rgba(78, 227, 19, 0.5);
+    color: black;
+    border: solid, 1px, burlywood;
+    width: 50px;
+    height:auto;
+    margin: 10px;
+    padding: 5px 10px;
+    position: relative;
+    bottom: 60px;
+}
+
+footer{
+    display:flex;
+    width: 2000px;
+    padding: 0 15px;
+    justify-content: center;
+    gap: 20px;
+}
+.author{
+    position: relative;
+    font-size:small;
+    color:burlywood;
+    padding:15px;
+}
+
