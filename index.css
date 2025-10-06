@@ -1,0 +1,145 @@
+html{
+    font-size: 16px;
+}
+
+/*the body of the page */
+body{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', "Geneva", Verdana, sans-serif;
+    width: 1500px;
+    background-color:hsl(43, 60%, 83%);
+}
+
+/*the header part of the page */
+header{
+    display: inline-flex;
+    background-color:#9d7d46;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 0.8rem;
+    font-weight: bolder;    
+}
+
+#logo {
+    width: 8%;
+    height: 8%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+a{
+    color: hsl(35, 41%, 27%);
+    background-color:hsl(43, 60%, 83%);
+    margin: 0.625rem;
+    padding: 0.5rem;
+    border-radius: 0.3rem;
+    text-decoration: none;
+    border:hsl(35, 41%, 27%) solid 1px;
+    text-transform: uppercase;
+}
+
+p{
+    font-family: "Montserrat" "Josefin Sans";
+    font-size: 1.5rem;
+    color: hsl(35, 41%, 27%);
+}
+
+a:hover {
+   color: white;
+   background-color: hsl(34, 77%, 26%);
+   text-decoration: underline;
+}
+
+/* coffee */
+#coffee h2{
+    text-align: left;
+    background-image: url("file:///C:/PROJECTS/POMPAS%20caf%C3%A9/resources/images/cafe%20img%202.avif");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-left: 1rem;
+}
+
+#coffee img{
+    width: 25%;
+    height: 25%;
+    flex-grow: 1;
+}
+
+/*sandwiches */
+#sandwiches h2{
+    text-align: left;
+    background-image: url("file:///C:/PROJECTS/POMPAS%20caf%C3%A9/resources/images/sandwiches%20-%20image%201.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    color:white;
+    padding-left: 1rem;
+    font-weight: bolder;
+}
+
+#sandwiches img{
+    width: 25%;
+    height: 25%;
+    flex-grow: 1;
+}
+
+/*cakes */
+#cakes h2{
+    text-align: left;
+    background-image: url("file:///C:/PROJECTS/POMPAS%20caf%C3%A9/resources/images/pastelaria%20-%20img.jfif");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    color: white;
+    padding-left: 1rem;
+    font-weight: bolder;
+}
+
+#cakes img{
+    width: 25%;
+    height: 25%;
+    flex-grow: 1;
+}
+
+/*the owners photos */
+#partners h2{
+   background-color: black;
+   height: 4rem;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: white;
+   font-weight: bolder;
+}
+
+
+#partners img{
+    width: 25%;
+    height: 50%;
+    display: inline-flex;
+    justify-content: space-around;
+}
+
+/*the footer of the page */
+footer {
+    display: inline-flex;
+    background-color:#9d7d46;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 0.8rem;
+    font-weight: bolder;
+    margin-top: 2rem;
+}
